@@ -1,0 +1,223 @@
+/**
+ * ComplaintForm Styles
+ * =====================
+ * Styles for the left panel complaint form.
+ * Matches the screenshot design with clean, professional styling.
+ */
+
+.complaint-form {
+  max-width: 900px;
+}
+
+/* Header row with title + status badge */
+.form-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+
+.form-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.form-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status-pending {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.status-ready {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.status-dot {
+  font-size: 10px;
+  color: #10B981;
+}
+
+/* Section styling */
+.form-section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #9CA3AF;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+/* Field row - 2 columns */
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.field-row.full-width {
+  grid-template-columns: 1fr;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+/* Input fields */
+.field-input {
+  height: 44px;
+  padding: 0 14px;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  color: #1a1a2e;
+  background-color: #ffffff;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.3s;
+}
+
+.field-input:focus {
+  outline: none;
+  border-color: #6C63FF;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
+}
+
+.field-input::placeholder {
+  color: #9CA3AF;
+  font-style: italic;
+}
+
+/* Filled field animation - subtle highlight */
+.field-input.filled {
+  border-color: #6C63FF;
+  background-color: #FAFBFF;
+}
+
+/* Textarea fields */
+.field-textarea {
+  padding: 12px 14px;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  color: #1a1a2e;
+  background-color: #ffffff;
+  resize: vertical;
+  min-height: 80px;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.3s;
+}
+
+.field-textarea:focus {
+  outline: none;
+  border-color: #6C63FF;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
+}
+
+.field-textarea::placeholder {
+  color: #9CA3AF;
+  font-style: italic;
+}
+
+.field-textarea.filled {
+  border-color: #6C63FF;
+  background-color: #FAFBFF;
+}
+
+/* Risk Assessment Section - special card styling */
+.risk-assessment-section {
+  background-color: #ffffff;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.risk-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.risk-icon {
+  flex-shrink: 0;
+}
+
+.risk-ai-icon {
+  flex-shrink: 0;
+}
+
+.risk-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.risk-label {
+  color: #6C63FF;
+  font-weight: 500;
+}
+
+/* Commit button */
+.commit-button {
+  width: 100%;
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+
+.commit-button.active {
+  background: linear-gradient(135deg, #6C63FF 0%, #8B5CF6 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(108, 99, 255, 0.3);
+}
+
+.commit-button.active:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(108, 99, 255, 0.4);
+}
+
+.commit-button.disabled {
+  background-color: #E5E7EB;
+  color: #9CA3AF;
+  cursor: not-allowed;
+}
